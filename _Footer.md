@@ -1,1 +1,1 @@
-Footer
+[sister wiki](https://github.com/kottans/library/wiki)
