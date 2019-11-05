@@ -1,6 +1,15 @@
-<details><summary><a href="/">[Home]</a></summary>
+[Home](./)
+[Philosophy](./Philosophy)
+[Code of Conduct](./Code-of-Conduct)
+<details><summary><a href="./Code-Review-Guidelines">Code Review Guidelines</a></summary>
 
-  * [Root 1](./Root-document-1)
-  * [Root 2](./Root-document-2)
+  * [General](./Code-Review%3A-General-Guidelines)
+  * [Web FE](./Code-Review%3A-Web-Frontend-Specific)
+
+</details>
+<details><summary><a href="./PR">Public Relations</a></summary>
+
+  * [Intro [Eng]](./PR%3A-Intro-[Eng])
+  * [Intro [Rus]](./PR%3A-Intro-[Rus])
 
 </details>
