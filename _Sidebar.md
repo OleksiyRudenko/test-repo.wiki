@@ -1,6 +1,7 @@
 * [Home](./)
 * [Philosophy](./Philosophy)
 * [Code of Conduct](./Code-of-Conduct)
+
 * <details><summary><a href="./Code-Review-Guidelines">Code Review Guidelines</a></summary>
 
   * [General](./Code-Review%3A-General-Guidelines)
