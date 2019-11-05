@@ -6,7 +6,8 @@
   * [General](./Code-Review%3A-General-Guidelines)
   * [Web FE](./Code-Review%3A-Web-Frontend-Specific)
 
-</details>
+  </details>
+
 * <details><summary><a href="./PR">Public Relations</a></summary>
 
   * [Intro [Eng]](./PR%3A-Intro-[Eng])
